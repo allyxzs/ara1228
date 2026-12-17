@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1228">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#03201e"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<rect x="34" y="118" width="172" height="34" rx="17" fill="none" stroke="url(#g)" stroke-width="7"/>
+<circle cx="62" cy="135" r="8" fill="#5eead4"/><circle cx="104" cy="135" r="8" fill="#5eead4"/><circle cx="146" cy="135" r="8" fill="#5eead4"/><circle cx="184" cy="135" r="8" fill="#5eead4"/>
+<rect x="52" y="66" width="40" height="40" rx="9" fill="url(#g)"/><rect x="112" y="66" width="40" height="40" rx="9" fill="#14b8a6" opacity="0.75"/>
+<path d="M72 46 v14 M132 46 v14" stroke="#5eead4" stroke-width="7" stroke-linecap="round"/>
+<text x="120" y="202" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#e6fff9">ARA 1228</text>
+</svg>
